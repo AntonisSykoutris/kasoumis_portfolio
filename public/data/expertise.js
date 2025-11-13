@@ -56,7 +56,44 @@ export const EXPERTIES = [
 ];
 
 export const experienceData = [
-    {
+  {
+    id: 6,
+    companyLink: 'https://www.opap.gr/',
+    companyName: 'OPAP',
+    role: 'Product Development Specialist',
+    period: 'Nov 2025 – Present',
+    description: [
+      "Support the development and continuous improvement of OPAP's online products to boost performance and UX.",
+      'Translate business goals into technical and operational requirements that align cross-functional teams.',
+      'Conduct feasibility studies and build business cases for new features and product innovations.',
+      'Maintain the product roadmap, manage milestones, and proactively address potential delivery risks.',
+      'Monitor digital and industry trends to spot optimization and growth opportunities.',
+      'Plan and execute UAT cycles to safeguard product quality prior to launch.',
+      'Create user manuals, guides, and training material for smooth rollouts and adoption.',
+      'Deliver post-launch support while analyzing insights to refine customer experience and product evolution.',
+    ],
+  },
+  {
+    id: 7,
+    companyLink: 'https://www.sleed.gr/',
+    companyName: 'SLEED',
+    role: 'Mid-Level Technical Project Manager',
+    period: 'Jun 2025 – Nov 2025',
+    description: [
+      'Plan and manage software project timelines, budgets, resources, and deliverable estimates.',
+      'Lead cross-functional agile teams through sprint planning, standups, and retrospectives.',
+      'Translate business needs into technical specifications, user stories, and stakeholder updates.',
+      'Identify technical risks related to architecture, performance, or delivery, and drive mitigation plans.',
+      'Define release standards, partner with QA on test strategies, and ensure launch readiness.',
+      'Leverage product and user metrics to guide feature optimization and data-driven decisions.',
+      'Provide client-facing technical consultation on platform features, APIs, and solution design.',
+      'Create and maintain detailed regression, functionality, and stress test scenarios to ensure consistency.',
+      'Engage in UAT and QA processes to uphold product quality standards.',
+      'Manage a portfolio of 10 client accounts, driving feature delivery for performance and satisfaction.',
+      'Resolve 250+ ClickUp tasks to keep project execution on track.',
+    ],
+  },
+  {
     id: 1,
     companyLink: 'https://www.verityguest.com/',
     companyName: 'Verity Guest',
