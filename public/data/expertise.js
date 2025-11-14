@@ -98,7 +98,7 @@ export const experienceData = [
     companyLink: 'https://www.verityguest.com/',
     companyName: 'Verity Guest',
     role: 'Product Manager',
-    period: 'April 2025 – Present',
+    period: 'April 2025 – Jun 2025',
     description: ['Collected quantitative product data and metrics through market research.'],
   },
   {
